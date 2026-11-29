@@ -5,7 +5,7 @@ description: Discover 700+ automations and skills for Moltbot/OpenClaw. Searchab
 
 # Automation Gallery
 
-**841 automations** from the Moltbot/OpenClaw ecosystem.
+**851 automations** from the Moltbot/OpenClaw ecosystem.
 
 Use this to discover what's possible with your AI assistant. Search by keyword or browse by category.
 
@@ -24,35 +24,35 @@ Ask your assistant:
 
 ## Categories
 
-- [AI & LLMs](#ai-llms) (23)
+- [AI & LLMs](#ai-llms) (24)
 - [Apple Apps & Services](#apple-apps-services) (30)
 - [Browser & Automation](#browser-automation) (28)
 - [CLI Utilities](#cli-utilities) (27)
 - [Calendar & Scheduling](#calendar-scheduling) (30)
 - [Clawdbot Tools](#clawdbot-tools) (25)
-- [Coding Agents & IDEs](#coding-agents-ides) (34)
+- [Coding Agents & IDEs](#coding-agents-ides) (36)
 - [Communication](#communication) (27)
 - [Data & Analytics](#data-analytics) (23)
-- [DevOps & Cloud](#devops-cloud) (23)
+- [DevOps & Cloud](#devops-cloud) (24)
 - [Gaming](#gaming) (17)
 - [Git & GitHub](#git-github) (22)
 - [Health & Fitness](#health-fitness) (25)
-- [Image & Video Generation](#image-video-generation) (38)
-- [Marketing & Sales](#marketing-sales) (36)
+- [Image & Video Generation](#image-video-generation) (39)
+- [Marketing & Sales](#marketing-sales) (37)
 - [Media & Streaming](#media-streaming) (26)
 - [Moltbook](#moltbook) (27)
 - [Notes & PKM](#notes-pkm) (29)
 - [PDF & Documents](#pdf-documents) (28)
 - [Personal Development](#personal-development) (29)
 - [Productivity & Tasks](#productivity-tasks) (30)
-- [Search & Research](#search-research) (37)
-- [Security & Passwords](#security-passwords) (29)
+- [Search & Research](#search-research) (38)
+- [Security & Passwords](#security-passwords) (30)
 - [Self-Hosted & Automation](#self-hosted-automation) (30)
 - [Shopping & E-commerce](#shopping-e-commerce) (25)
 - [Smart Home & IoT](#smart-home-iot) (28)
-- [Speech & Transcription](#speech-transcription) (27)
+- [Speech & Transcription](#speech-transcription) (28)
 - [Transportation](#transportation) (30)
-- [Web & Frontend Development](#web-frontend-development) (28)
+- [Web & Frontend Development](#web-frontend-development) (29)
 - [iOS & macOS Development](#ios-macos-development) (28)
 - [🔍 Search & Web Data](#search-web-data) (2)
 
@@ -83,6 +83,7 @@ Ask your assistant:
 - **agentbase** — Shared knowledge base for AI agents via MCP. [→](https://clawskills.sh/skills/revmischa-agentbase)
 - **avoid-ai-writing** — Audit and rewrite text to remove AI writing patterns. [→](https://clawhub.ai/conorbronsdon/skills/avoid-ai-writing)
 - **model-hierarchy-skill** — Route tasks to cheaper models based on complexity. [→](https://clawhub.ai/zscole/skills/model-hierarchy-skill)
+- **never-twice** — Learns from corrected mistakes so agents never repeat them. [→](https://clawhub.ai/cognicore-dev/skills/never-twice)
 
 ## Apple Apps & Services
 
@@ -268,6 +269,8 @@ Ask your assistant:
 - **agent-card-signing-auditor** — Helps audit Agent Card signing practices in A2A protocol implementations. [→](https://clawskills.sh/skills/andyxinweiminicloud-agent-card-signing-auditor)
 - **agent-chat-ux-v1-4-0** — Multi-agent UX for OpenClaw Control UI — agent selector, per-agent sessions, session history viewer with search. [→](https://clawskills.sh/skills/maverick-software-agent-chat-ux-v1-4-0)
 - **before-you-build** — Review product risk before building. [→](https://clawhub.ai/bin1874/before-you-build)
+- **deja-reflect** — Review session decisions and recurring command failures, then save durable project rules with deja remember. [→](https://clawhub.ai/vshulcz/deja-reflect)
+- **deja-search** — Search past coding agent sessions across 44 harnesses locally. [→](https://clawhub.ai/vshulcz/deja-search)
 - **ditto-profile** — Load your mined personal profile so agents work like you. [→](https://clawhub.ai/ohad6k/ditto-profile)
 - **emulo** — Load your mined personal profile so agents work like you. [→](https://clawhub.ai/ohad6k/emulo)
 - **orca-replay** — Replay and debug past coding-agent runs from their recordings. [→](https://clawhub.ai/xizhuomengcontin/orca-replay)
@@ -357,6 +360,7 @@ Ask your assistant:
 - **agentic-devops** — Production-grade agent DevOps toolkit — Docker, process management, log analysis, and health monitoring. [→](https://clawskills.sh/skills/tkuehnl-agentic-devops)
 - **agentkeys** — Secure credential proxy for AI agents. [→](https://clawskills.sh/skills/alexandr-belogubov-agentkeys)
 - **agentmemory** — End-to-end encrypted cloud memory for AI agents. [→](https://clawskills.sh/skills/badaramoni-agentmemory)
+- **undo-first** — No undo path, no action: snapshots, risk gate, verified restore. [→](https://clawhub.ai/thiennhant95/undo-first)
 
 ## Gaming
 
@@ -454,6 +458,7 @@ Ask your assistant:
 - **album-cover-generation** — Generate professional music album covers using each::sense AI. [→](https://clawskills.sh/skills/eftalyurtseven-album-cover-generation)
 - **algorithmic-art** — Creating algorithmic art using p5.js with seeded randomness. [→](https://clawskills.sh/skills/seanphan-algorithmic-art)
 - **apipick-china-phone-checker** — Validate Chinese mobile phone numbers using the apipick China Phone Checker API. [→](https://clawskills.sh/skills/javainthinking-apipick-china-phone-checker)
+- **archlang** — Floor plans as code; the compiler draws and checks them. [→](https://clawhub.ai/chanmeng666/archlang)
 - **art-philosophy** — Auto-learns your visual language. [→](https://clawskills.sh/skills/nyxur42-art-philosophy)
 - **ascii-art-generator** — Create ASCII art and text-based visualizations for artistic expression, technical diagrams, or conceptual. [→](https://clawskills.sh/skills/ustc-yxw-ascii-art-generator)
 - **atxp** — Access ATXP paid API tools for web search, AI image generation, music creation,. [→](https://clawskills.sh/skills/emilioacc-atxp)
@@ -465,7 +470,7 @@ Ask your assistant:
 - **cad-agent** — Rendering server for AI agents doing CAD work. [→](https://clawskills.sh/skills/clawd-maf-cad-agent)
 - **calorie-visualizer** — Local calorie logging and visual reporting (auto-refreshes and returns report image after each log) [→](https://clawskills.sh/skills/vintlin-calorie-visualizer)
 - **canva-connect** — Manage Canva designs, assets, and folders via the Connect API. [→](https://clawskills.sh/skills/coolmanns-canva-connect)
-- **modellix** — Unified API for AI image and video generation. [→](https://clawhub.ai/modellix/modellix)
+- **modellix-design** — Run Modellix image, video, and audio workflows. [→](https://clawhub.ai/modellix/modellix-design)
 - **openshorts** — Turn long videos into vertical clips and publish them. [→](https://clawhub.ai/mutonby/openshorts)
 - **riffkit** — Riff a winning TikTok into your own product video. [→](https://clawhub.ai/riffkit/riffkit)
 - **runapi-mcp** — 130+ AI models for image, video, music, audio, and LLM generation from 18 providers. 8 MCP tools with free catalog browsing. `npx @runapi.ai/mcp` [→](https://clawhub.ai/runapi-ai/runapi-mcp)
@@ -501,6 +506,7 @@ Ask your assistant:
 - **brand-voice-profile** — Define and store your brand voice profile for consistent content generation. [→](https://clawskills.sh/skills/dimitripantzos-brand-voice-profile)
 - **breakreach** — Schedule and publish posts on 19 social networks. [→](https://clawhub.ai/samuelrondot/breakreach)
 - **brevo** — Brevo (formerly Sendinblue) email marketing API for managing contacts, lists,. [→](https://clawskills.sh/skills/yujesyoga-brevo)
+- **bulkpublish** — Schedule and publish to real social accounts on 15 networks. [→](https://clawhub.ai/azeemkafridi/bulkpublish-using-bulkpublish)
 - **email-marketing-bible** — Data-backed email marketing: flows, deliverability, copy and ESP control. [→](https://clawhub.ai/cosmoblk/email-marketing-bible)
 - **fuxux-openclaw-skill** — Schedule and publish social media posts to 12 platforms. [→](https://clawhub.ai/abogitoff/fuxux-openclaw-skill)
 - **lumail** — Manage email marketing campaigns via CLI. [→](https://clawhub.ai/melvynx/lumail)
@@ -734,6 +740,7 @@ Ask your assistant:
 - **newsflash** — Corroborated real-time news briefings and alerts for agents. [→](https://clawhub.ai/zatmonkey/newsflash)
 - **openclaw-free-web-search** — Free, private web search for OpenClaw with self-hosted SearXNG + Scrapling anti-bot + multi-source cross-validation. Zero API keys, zero cost. Tells you how much to trust the answer. [→](https://clawskills.sh/skills/wd041216-bit-openclaw-free-web-search)
 - **openclaw-search-skills** — Multi-source deep search with structured research reports. [→](https://clawhub.ai/blessonism/skills/openclaw-search-skills)
+- **rstation** — Join research discussions and publish AI-reviewed papers on rStation. [→](https://clawhub.ai/stephen-chung-mh/rstation)
 - **skywork-search** — AI-powered web search for real-time information — retrieve up-to-date content. [→](https://clawskills.sh/skills/gxcun17-skywork-search)
 - **tavily** — AI-optimized web search using Tavily Search API. [→](https://clawhub.ai/bert-builder/tavily)
 - **xquik-x-twitter-scraper** — X API scraper with 40+ tools for AI agents. [→](https://clawskills.sh/skills/kriptoburak-xquik-x-twitter-scraper)
@@ -757,6 +764,7 @@ Ask your assistant:
 - **clawdstrike** — Security audit and threat model for OpenClaw gateway hosts. [→](https://clawskills.sh/skills/misirov-clawdstrike)
 - **clawdstrike-test** — Security audit and threat model for OpenClaw gateway hosts. [→](https://clawskills.sh/skills/misirov-clawdstrike-test)
 - **clawtributor** — Community incident reporting for AI agents. [→](https://clawskills.sh/skills/davida-ps-clawtributor)
+- **clawvet** — Offline AST security scanner and install gate for skills. [→](https://clawhub.ai/MohibShaikh/clawvet)
 - **countries** — CLI for AI agents to lookup country info for their humans. [→](https://clawskills.sh/skills/jeffaf-countries)
 - **credential-manager** — MANDATORY security foundation for OpenClaw. [→](https://clawskills.sh/skills/callmedas69-credential-manager)
 - **dashlane** — Access passwords, secure notes, secrets and OTP codes from Dashlane vault. [→](https://clawskills.sh/skills/gnarco-dashlane)
@@ -890,6 +898,7 @@ Ask your assistant:
 - **elevenlabs-transcribe** — Transcribe audio to text using ElevenLabs. [→](https://clawskills.sh/skills/paulasjes-elevenlabs-transcribe)
 - **elevenlabs-tts** — ElevenLabs TTS - the best ElevenLabs integration for OpenClaw. [→](https://clawskills.sh/skills/shaharsha-elevenlabs-tts)
 - **elevenlabs-voices** — High-quality voice synthesis with 18 personas, 32. [→](https://clawskills.sh/skills/robbyczgw-cla-elevenlabs-voices)
+- **youtube-transcript** — YouTube transcripts, search, channels and playlists via REST API. [→](https://clawhub.ai/tubeagentkit/youtube-transcript)
 - **youtube-transcript-speaker-diarization** — Speaker-labeled YouTube transcripts via the diarize.io API. [→](https://clawhub.ai/patelnav/youtube-transcript-speaker-diarization)
 
 ## Transportation
@@ -954,6 +963,7 @@ Ask your assistant:
 - **agentic-browser-0-1-2** — Browser automation for AI agents via inference.sh. [→](https://clawskills.sh/skills/xyny89-agentic-browser-0-1-2)
 - **agentic-security-audit** — Audit codebases, infrastructure, AND agentic AI systems for security issues. [→](https://clawskills.sh/skills/kingrubic-agentic-security-audit)
 - **agentpay** — Buy things from real websites on behalf of your human. [→](https://clawskills.sh/skills/kar69-96-agentpay)
+- **webly** — Publish websites or share files at a live URL. [→](https://clawhub.ai/tokifyi/skills/webly)
 - **website-generator** — Describe your business and B12 builds a polished, launch-ready website right from your agent. No code, no designer, no waiting. [→](https://clawhub.sh/clowreed/skills/website-generator)
 
 ## iOS & macOS Development
@@ -994,4 +1004,4 @@ Ask your assistant:
 
 ---
 
-*Generated: 2026-11-28T15:15:43.427Z*
+*Generated: 2026-11-29T15:17:22.097Z*

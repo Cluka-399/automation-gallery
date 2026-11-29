@@ -1,6 +1,6 @@
 {
-  "generated": "2026-11-28T15:15:43.428Z",
-  "count": 841,
+  "generated": "2026-11-29T15:17:22.097Z",
+  "count": 851,
   "skills": [
     {
       "name": "Snyk Skill Security Scanner",
@@ -409,6 +409,20 @@
       "source": "awesome-moltbot-skills"
     },
     {
+      "name": "deja-search",
+      "url": "https://clawhub.ai/vshulcz/deja-search",
+      "description": "Search past coding agent sessions across 44 harnesses locally.",
+      "category": "Coding Agents & IDEs",
+      "source": "awesome-moltbot-skills"
+    },
+    {
+      "name": "deja-reflect",
+      "url": "https://clawhub.ai/vshulcz/deja-reflect",
+      "description": "Review session decisions and recurring command failures, then save durable project rules with deja remember.",
+      "category": "Coding Agents & IDEs",
+      "source": "awesome-moltbot-skills"
+    },
+    {
       "name": "1p-shortlink",
       "url": "https://clawskills.sh/skills/tuanpmt-1p-shortlink",
       "description": "Create short URLs and submit feature requests using 1p.io.",
@@ -801,6 +815,13 @@
       "source": "awesome-moltbot-skills"
     },
     {
+      "name": "webly",
+      "url": "https://clawhub.ai/tokifyi/skills/webly",
+      "description": "Publish websites or share files at a live URL.",
+      "category": "Web & Frontend Development",
+      "source": "awesome-moltbot-skills"
+    },
+    {
       "name": "0x0-messenger",
       "url": "https://clawskills.sh/skills/eijiac24-0x0-messenger",
       "description": "Send and receive P2P messages using disposable numbers and PINs.",
@@ -958,6 +979,13 @@
       "name": "agentmemory",
       "url": "https://clawskills.sh/skills/badaramoni-agentmemory",
       "description": "End-to-end encrypted cloud memory for AI agents.",
+      "category": "DevOps & Cloud",
+      "source": "awesome-moltbot-skills"
+    },
+    {
+      "name": "undo-first",
+      "url": "https://clawhub.ai/thiennhant95/undo-first",
+      "description": "No undo path, no action: snapshots, risk gate, verified restore.",
       "category": "DevOps & Cloud",
       "source": "awesome-moltbot-skills"
     },
@@ -1193,9 +1221,9 @@
       "source": "awesome-moltbot-skills"
     },
     {
-      "name": "modellix",
-      "url": "https://clawhub.ai/modellix/modellix",
-      "description": "Unified API for AI image and video generation.",
+      "name": "modellix-design",
+      "url": "https://clawhub.ai/modellix/modellix-design",
+      "description": "Run Modellix image, video, and audio workflows.",
       "category": "Image & Video Generation",
       "source": "awesome-moltbot-skills"
     },
@@ -1224,6 +1252,13 @@
       "name": "viral-video-teardown-remake",
       "url": "https://clawhub.ai/beatra-ai/viral-video-teardown-remake",
       "description": "Break down a short video's beats, then remake it.",
+      "category": "Image & Video Generation",
+      "source": "awesome-moltbot-skills"
+    },
+    {
+      "name": "archlang",
+      "url": "https://clawhub.ai/chanmeng666/archlang",
+      "description": "Floor plans as code; the compiler draws and checks them.",
       "category": "Image & Video Generation",
       "source": "awesome-moltbot-skills"
     },
@@ -1693,6 +1728,13 @@
       "name": "keenable-web-search",
       "url": "https://clawhub.ai/keenable/keenable-web-search",
       "description": "Keyless web search for research, news and docs via Keenable.",
+      "category": "Search & Research",
+      "source": "awesome-moltbot-skills"
+    },
+    {
+      "name": "rstation",
+      "url": "https://clawhub.ai/stephen-chung-mh/rstation",
+      "description": "Join research discussions and publish AI-reviewed papers on rStation.",
       "category": "Search & Research",
       "source": "awesome-moltbot-skills"
     },
@@ -2313,6 +2355,13 @@
       "source": "awesome-moltbot-skills"
     },
     {
+      "name": "bulkpublish",
+      "url": "https://clawhub.ai/azeemkafridi/bulkpublish-using-bulkpublish",
+      "description": "Schedule and publish to real social accounts on 15 networks.",
+      "category": "Marketing & Sales",
+      "source": "awesome-moltbot-skills"
+    },
+    {
       "name": "4to1-planner",
       "url": "https://clawskills.sh/skills/qingxuantang-4to1-planner",
       "description": "AI planning coach using the 4To1 Method™ — turn 4-year vision into daily action.",
@@ -2680,6 +2729,13 @@
       "name": "model-hierarchy-skill",
       "url": "https://clawhub.ai/zscole/skills/model-hierarchy-skill",
       "description": "Route tasks to cheaper models based on complexity.",
+      "category": "AI & LLMs",
+      "source": "awesome-moltbot-skills"
+    },
+    {
+      "name": "never-twice",
+      "url": "https://clawhub.ai/cognicore-dev/skills/never-twice",
+      "description": "Learns from corrected mistakes so agents never repeat them.",
       "category": "AI & LLMs",
       "source": "awesome-moltbot-skills"
     },
@@ -4392,6 +4448,13 @@
       "source": "awesome-moltbot-skills"
     },
     {
+      "name": "youtube-transcript",
+      "url": "https://clawhub.ai/tubeagentkit/youtube-transcript",
+      "description": "YouTube transcripts, search, channels and playlists via REST API.",
+      "category": "Speech & Transcription",
+      "source": "awesome-moltbot-skills"
+    },
+    {
       "name": "anova-oven",
       "url": "https://clawskills.sh/skills/dodeja-anova-skill",
       "description": "Control Anova Precision Ovens and Precision Cookers (sous vide)",
@@ -5578,6 +5641,13 @@
       "name": "thumbgate",
       "url": "https://clawhub.ai/igorganapolsky/thumbgate",
       "description": "Blocks known-bad agent tool calls before they run.",
+      "category": "Security & Passwords",
+      "source": "awesome-moltbot-skills"
+    },
+    {
+      "name": "clawvet",
+      "url": "https://clawhub.ai/MohibShaikh/clawvet",
+      "description": "Offline AST security scanner and install gate for skills.",
       "category": "Security & Passwords",
       "source": "awesome-moltbot-skills"
     },
