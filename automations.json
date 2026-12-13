@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-12T21:49:14.745Z",
-  "count": 851,
+  "generated": "2026-12-13T21:05:29.113Z",
+  "count": 859,
   "skills": [
     {
       "name": "Snyk Skill Security Scanner",
@@ -822,6 +822,13 @@
       "source": "awesome-moltbot-skills"
     },
     {
+      "name": "shipstatic",
+      "url": "https://clawhub.ai/shipstatic-com/skills/shipstatic",
+      "description": "Publish sites at a live link, no account needed.",
+      "category": "Web & Frontend Development",
+      "source": "awesome-moltbot-skills"
+    },
+    {
       "name": "0x0-messenger",
       "url": "https://clawskills.sh/skills/eijiac24-0x0-messenger",
       "description": "Send and receive P2P messages using disposable numbers and PINs.",
@@ -986,6 +993,13 @@
       "name": "undo-first",
       "url": "https://clawhub.ai/thiennhant95/undo-first",
       "description": "No undo path, no action: snapshots, risk gate, verified restore.",
+      "category": "DevOps & Cloud",
+      "source": "awesome-moltbot-skills"
+    },
+    {
+      "name": "logbrew-debug-production",
+      "url": "https://clawhub.ai/furkanerday/skills/logbrew-debug-production",
+      "description": "Debug production bugs from LogBrew errors, logs, and traces.",
       "category": "DevOps & Cloud",
       "source": "awesome-moltbot-skills"
     },
@@ -1469,6 +1483,13 @@
       "name": "mh-apple-reminders",
       "url": "https://clawskills.sh/skills/mohdalhashemi98-hue-mh-apple-reminders",
       "description": "Manage Apple Reminders via remindctl CLI (list, add, edit, complete, delete)",
+      "category": "Apple Apps & Services",
+      "source": "awesome-moltbot-skills"
+    },
+    {
+      "name": "pear-apple",
+      "url": "https://clawhub.ai/ashtonau/pear-apple",
+      "description": "Manage iCloud calendars, contacts, and legacy CalDAV reminders through Pear.",
       "category": "Apple Apps & Services",
       "source": "awesome-moltbot-skills"
     },
@@ -2362,6 +2383,13 @@
       "source": "awesome-moltbot-skills"
     },
     {
+      "name": "antwork",
+      "url": "https://clawhub.ai/iker-gonzalez/antwork",
+      "description": "Draft, schedule and publish social posts in each account's voice.",
+      "category": "Marketing & Sales",
+      "source": "awesome-moltbot-skills"
+    },
+    {
       "name": "4to1-planner",
       "url": "https://clawskills.sh/skills/qingxuantang-4to1-planner",
       "description": "AI planning coach using the 4To1 Method™ — turn 4-year vision into daily action.",
@@ -2736,6 +2764,13 @@
       "name": "never-twice",
       "url": "https://clawhub.ai/cognicore-dev/skills/never-twice",
       "description": "Learns from corrected mistakes so agents never repeat them.",
+      "category": "AI & LLMs",
+      "source": "awesome-moltbot-skills"
+    },
+    {
+      "name": "the-big-council",
+      "url": "https://clawhub.ai/lukefen31/skills/the-big-council",
+      "description": "Anonymous multi-model blind second opinions via MCP.",
       "category": "AI & LLMs",
       "source": "awesome-moltbot-skills"
     },
@@ -4259,6 +4294,13 @@
       "source": "awesome-moltbot-skills"
     },
     {
+      "name": "sending-emails",
+      "url": "https://clawhub.ai/mailtrap/sending-emails",
+      "description": "Mailtrap email sending, templates, contacts, domains and inbound email.",
+      "category": "Communication",
+      "source": "awesome-moltbot-skills"
+    },
+    {
       "name": "addis-assistant-stt",
       "url": "https://clawskills.sh/skills/dagmawibabi-addis-assistant-stt",
       "description": "Provides Speech-to-Text (STT) and text.",
@@ -4451,6 +4493,20 @@
       "name": "youtube-transcript",
       "url": "https://clawhub.ai/tubeagentkit/youtube-transcript",
       "description": "YouTube transcripts, search, channels and playlists via REST API.",
+      "category": "Speech & Transcription",
+      "source": "awesome-moltbot-skills"
+    },
+    {
+      "name": "subtext-youtube-transcript",
+      "url": "https://clawhub.ai/vsaranyuk/subtext-youtube-transcript",
+      "description": "YouTube transcripts, viewer comments, notes, repurposing, and fact-checking via curl.",
+      "category": "Speech & Transcription",
+      "source": "awesome-moltbot-skills"
+    },
+    {
+      "name": "vidnavigator-watch",
+      "url": "https://clawhub.ai/vidnavigator/vidnavigator-watch",
+      "description": "Watch, transcribe and search YouTube, TikTok and Instagram videos.",
       "category": "Speech & Transcription",
       "source": "awesome-moltbot-skills"
     },
