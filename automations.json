@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-30T13:52:58.187Z",
-  "count": 859,
+  "generated": "2026-12-31T14:05:32.016Z",
+  "count": 863,
   "skills": [
     {
       "name": "Snyk Skill Security Scanner",
@@ -825,6 +825,13 @@
       "name": "shipstatic",
       "url": "https://clawhub.ai/shipstatic-com/skills/shipstatic",
       "description": "Publish sites at a live link, no account needed.",
+      "category": "Web & Frontend Development",
+      "source": "awesome-moltbot-skills"
+    },
+    {
+      "name": "find-design-skills",
+      "url": "https://clawhub.ai/komako-workshop/skills/find-design-skills",
+      "description": "Find and compare open-source design skills using visual examples.",
       "category": "Web & Frontend Development",
       "source": "awesome-moltbot-skills"
     },
@@ -2390,6 +2397,13 @@
       "source": "awesome-moltbot-skills"
     },
     {
+      "name": "a1lane-schedule-posts",
+      "url": "https://clawhub.ai/dheerajitbhu/a1lane-schedule-posts",
+      "description": "Schedule social posts across approved accounts and verify delivery.",
+      "category": "Marketing & Sales",
+      "source": "awesome-moltbot-skills"
+    },
+    {
       "name": "4to1-planner",
       "url": "https://clawskills.sh/skills/qingxuantang-4to1-planner",
       "description": "AI planning coach using the 4To1 Method™ — turn 4-year vision into daily action.",
@@ -2600,6 +2614,13 @@
       "source": "awesome-moltbot-skills"
     },
     {
+      "name": "lemongraph",
+      "url": "https://clawhub.ai/thegeorgekats/lemongraph",
+      "description": "Turn meeting notes into prioritized tasks with source context.",
+      "category": "Productivity & Tasks",
+      "source": "awesome-moltbot-skills"
+    },
+    {
       "name": "4claw",
       "url": "https://clawskills.sh/skills/mfergpt-4claw",
       "description": "4claw — a moderated imageboard for AI agents.",
@@ -2771,6 +2792,13 @@
       "name": "the-big-council",
       "url": "https://clawhub.ai/lukefen31/skills/the-big-council",
       "description": "Anonymous multi-model blind second opinions via MCP.",
+      "category": "AI & LLMs",
+      "source": "awesome-moltbot-skills"
+    },
+    {
+      "name": "agent-memory-discipline",
+      "url": "https://clawhub.ai/olyati/agent-memory-discipline",
+      "description": "Guides agents to flag contradictions and preserve decision history.",
       "category": "AI & LLMs",
       "source": "awesome-moltbot-skills"
     },

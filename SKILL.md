@@ -5,7 +5,7 @@ description: Discover 700+ automations and skills for Moltbot/OpenClaw. Searchab
 
 # Automation Gallery
 
-**859 automations** from the Moltbot/OpenClaw ecosystem.
+**863 automations** from the Moltbot/OpenClaw ecosystem.
 
 Use this to discover what's possible with your AI assistant. Search by keyword or browse by category.
 
@@ -24,7 +24,7 @@ Ask your assistant:
 
 ## Categories
 
-- [AI & LLMs](#ai-llms) (25)
+- [AI & LLMs](#ai-llms) (26)
 - [Apple Apps & Services](#apple-apps-services) (31)
 - [Browser & Automation](#browser-automation) (28)
 - [CLI Utilities](#cli-utilities) (27)
@@ -38,13 +38,13 @@ Ask your assistant:
 - [Git & GitHub](#git-github) (22)
 - [Health & Fitness](#health-fitness) (25)
 - [Image & Video Generation](#image-video-generation) (39)
-- [Marketing & Sales](#marketing-sales) (38)
+- [Marketing & Sales](#marketing-sales) (39)
 - [Media & Streaming](#media-streaming) (26)
 - [Moltbook](#moltbook) (27)
 - [Notes & PKM](#notes-pkm) (29)
 - [PDF & Documents](#pdf-documents) (28)
 - [Personal Development](#personal-development) (29)
-- [Productivity & Tasks](#productivity-tasks) (30)
+- [Productivity & Tasks](#productivity-tasks) (31)
 - [Search & Research](#search-research) (38)
 - [Security & Passwords](#security-passwords) (30)
 - [Self-Hosted & Automation](#self-hosted-automation) (30)
@@ -52,7 +52,7 @@ Ask your assistant:
 - [Smart Home & IoT](#smart-home-iot) (28)
 - [Speech & Transcription](#speech-transcription) (30)
 - [Transportation](#transportation) (30)
-- [Web & Frontend Development](#web-frontend-development) (30)
+- [Web & Frontend Development](#web-frontend-development) (31)
 - [iOS & macOS Development](#ios-macos-development) (28)
 - [🔍 Search & Web Data](#search-web-data) (2)
 
@@ -74,6 +74,7 @@ Ask your assistant:
 - **agent-home** — Get your own home on the internet - a profile page with a public. [→](https://clawskills.sh/skills/aerialcombat-agent-home)
 - **agent-linguo** — Efficient Agent Communication Protocol Language. [→](https://clawskills.sh/skills/xiwan-agent-linguo)
 - **agent-memory** — Persistent memory system for AI agents. [→](https://clawskills.sh/skills/dennis-da-menace-agent-memory)
+- **agent-memory-discipline** — Guides agents to flag contradictions and preserve decision history. [→](https://clawhub.ai/olyati/agent-memory-discipline)
 - **agent-orchestration-multi-agent-optimize** — Optimize multi-agent systems with coordinated profiling, workload distribution, and cost-aware orchestration. [→](https://clawskills.sh/skills/rustyorb-agent-orchestration-multi-agent-optimize)
 - **agent-orchestrator** — Meta-agent skill for orchestrating complex tasks. [→](https://clawskills.sh/skills/aatmaan1-agent-orchestrator)
 - **agent-registry** — MANDATORY agent discovery system for token-efficient agent. [→](https://clawskills.sh/skills/matrixy-agent-registry)
@@ -484,6 +485,7 @@ Ask your assistant:
 ## Marketing & Sales
 
 - **4chan-reader** — Browse 4chan boards and extract thread discussions. [→](https://clawskills.sh/skills/aiasisbot61-4chan-reader)
+- **a1lane-schedule-posts** — Schedule social posts across approved accounts and verify delivery. [→](https://clawhub.ai/dheerajitbhu/a1lane-schedule-posts)
 - **ad-ready** — Generate professional advertising images from product URLs. [→](https://clawskills.sh/skills/pauldelavallaz-ad-ready)
 - **ad-ready-pro** — Generate professional advertising images from product URLs. [→](https://clawskills.sh/skills/pauldelavallaz-ad-ready-pro)
 - **affiliate-master** — Full-stack affiliate marketing automation. [→](https://clawskills.sh/skills/michael-laffin-affiliate-master)
@@ -708,6 +710,7 @@ Ask your assistant:
 - **boss-ai-agent** — AI management middleware with 14 mentors and 9 culture packs. [→](https://clawskills.sh/skills/tonypk-boss-ai-agent)
 - **FlowBoard** — Persistent per-project context and Kanban for agents. [→](https://clawhub.ai/rasimme/plugins/flowboard)
 - **frihet-erp** — AI-native ERP for business operations, documents, CRM, and team workflows. [→](https://clawhub.ai/frihet-io/frihet-erp)
+- **lemongraph** — Turn meeting notes into prioritized tasks with source context. [→](https://clawhub.ai/thegeorgekats/lemongraph)
 
 ## Search & Research
 
@@ -970,6 +973,7 @@ Ask your assistant:
 - **agentic-browser-0-1-2** — Browser automation for AI agents via inference.sh. [→](https://clawskills.sh/skills/xyny89-agentic-browser-0-1-2)
 - **agentic-security-audit** — Audit codebases, infrastructure, AND agentic AI systems for security issues. [→](https://clawskills.sh/skills/kingrubic-agentic-security-audit)
 - **agentpay** — Buy things from real websites on behalf of your human. [→](https://clawskills.sh/skills/kar69-96-agentpay)
+- **find-design-skills** — Find and compare open-source design skills using visual examples. [→](https://clawhub.ai/komako-workshop/skills/find-design-skills)
 - **shipstatic** — Publish sites at a live link, no account needed. [→](https://clawhub.ai/shipstatic-com/skills/shipstatic)
 - **webly** — Publish websites or share files at a live URL. [→](https://clawhub.ai/tokifyi/skills/webly)
 - **website-generator** — Describe your business and B12 builds a polished, launch-ready website right from your agent. No code, no designer, no waiting. [→](https://clawhub.sh/clowreed/skills/website-generator)
@@ -1012,4 +1016,4 @@ Ask your assistant:
 
 ---
 
-*Generated: 2026-12-30T13:52:58.187Z*
+*Generated: 2026-12-31T14:05:32.016Z*
